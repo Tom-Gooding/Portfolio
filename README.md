@@ -13,6 +13,7 @@ This repository contains samples of data analytics projects I've completed using
 - [Rutgers Research](https://github.com/Tom-Gooding/Portfolio/tree/main/Data_Projects/Rutgers%20Research)
   - [Rutgers_SQL_Project](https://github.com/Tom-Gooding/Portfolio/tree/main/Data_Projects/Rutgers%20Research/Rutgers_SQL_Project)
   - [Rutgers_DXA_Sleep](https://github.com/Tom-Gooding/Portfolio/tree/main/Data_Projects/Rutgers%20Research/Rutgers_Sleep_DXA_study)
+  - [Rutgers Sleep Profiler EEG Data Analysis](https://github.com/Tom-Gooding/Portfolio/tree/main/Data_Projects/Rutgers%20Research/Sleep_Profiler_SOP)
 - [Sleep Data Analysis (WSU) ](https://github.com/Tom-Gooding/Portfolio/tree/main/Data_Projects/Sleep_data)
 - [Proteomics_analysis (WSU)](https://github.com/Tom-Gooding/Portfolio/tree/main/Data_Projects/proteomics_analysis)
 
